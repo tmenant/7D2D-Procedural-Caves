@@ -52,12 +52,12 @@ public class ItemActionPlaceAsBlock_ExecuteAction
         BlockPlacement.EnumRotationMode mode;
         int localRot;
         PropTransform propTransform;
-        if (invData is ItemClassBlock.ItemBlockInventoryData itemBlockInventoryData)
+        if (invData.IsBlock)
         {
-            placement = itemBlockInventoryData.Placement;
-            mode = itemBlockInventoryData.mode;
-            localRot = itemBlockInventoryData.localRot;
-            propTransform = itemBlockInventoryData.propTransform;
+            placement = invData.Placement;
+            mode = invData.mode;
+            localRot = invData.localRot;
+            propTransform = invData.propTransform;
         }
         else
         {
@@ -105,6 +105,7 @@ public class ItemActionPlaceAsBlock_ExecuteAction
         }
         invData.holdingEntity.PlayOneShot((__instance.soundStart != null) ? __instance.soundStart : "placeblock");
         (invData.holdingEntity as EntityPlayerLocal).DropTimeDelay = 0.5f;
+
         return false;
     }
 

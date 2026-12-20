@@ -16,7 +16,7 @@ public class DebugItemConsoleCmd : ConsoleCmdAbstract
             logger.Info($"[DebugItem] part: {partName}");
         }
 
-        foreach (var mod in itemValue.Modifications)
+        foreach (var mod in itemValue.modifications)
         {
             logger.Info($"[DebugItem] mod: {mod.ItemClass.Name}");
         }
