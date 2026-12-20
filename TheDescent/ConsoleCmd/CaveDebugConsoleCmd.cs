@@ -19,7 +19,16 @@ public class CaveDebugConsoleCmd : ConsoleCmdAbstract
     public override string getHelp()
     {
         return @"Cave debug commands:
-            - sgms [value]: set god mode speed, from the given float value
+            Usage: cavedebug <command> [arguments] (alias: cd)
+            - cluster: select the block clusters in the prefab at the player's position.
+            - prefab: select the bounds of the prefab at the player's position.
+            - deco [blockID] [rotation]: log the block at the selection position and replace it
+                with the block ID and rotation provided.
+            - spawn: toggle cave spawning on or off.
+            - sgms [value]: set the player's god mode speed modifier to the given float value.
+            - moon [scale]: set the cave moon light scale to the given float value.
+            - marker: select the cave marker bounds in the prefab the player is in.
+            - getheight, height, gh: log the terrain height at the player's position.
         ";
     }
 
