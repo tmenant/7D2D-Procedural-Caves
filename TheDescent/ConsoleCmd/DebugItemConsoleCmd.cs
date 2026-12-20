@@ -11,14 +11,20 @@ public class DebugItemConsoleCmd : ConsoleCmdAbstract
         var itemData = player.inventory.holdingItemData;
         var itemClass = player.inventory.holdingItem;
 
-        foreach (var partName in player.parts.Keys)
+        if (player.parts != null)
         {
-            logger.Info($"[DebugItem] part: {partName}");
+            foreach (var partName in player.parts.Keys)
+            {
+                logger.Info($"[DebugItem] part: {partName}");
+            }
         }
 
-        foreach (var mod in itemValue.Modifications)
+        if (itemValue.modifications != null)
         {
-            logger.Info($"[DebugItem] mod: {mod.ItemClass.Name}");
+            foreach (var mod in itemValue.modifications)
+            {
+                logger.Info($"[DebugItem] mod: {mod.ItemClass.Name}");
+            }
         }
 
         if (itemValue == null)

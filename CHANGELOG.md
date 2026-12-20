@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-12-20
+
+### Fixed
+- Fixed `ItemActionPlaceAsBlock` harmony patch, preventing stability issues when looting in caves
+- Fixed `CaveDebugConsoleCmd` harmony patches for V3.5
+- Fixed flare ItemClass for V3.5
+- Fixed cave lights flickers for V3.5
+
+### Changed
+- CaveDebugConsoleCmd: updated command documentation
+
 ## [3.0.0] - 2026-07-22
 
 ### Added
@@ -129,6 +140,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - First release
 
 [unreleased]: https://github.com/tmenant/7D2D-Procedural-Caves/compare/master...unreleased
+[3.1.0]: https://github.com/tmenant/7D2D-Procedural-Caves/compare/3.0.0...3.1.0
 [3.0.0]: https://github.com/tmenant/7D2D-Procedural-Caves/compare/2.2.1...3.0.0
 [2.2.1]: https://github.com/tmenant/7D2D-Procedural-Caves/compare/2.2.0...2.2.1
 [2.2.0]: https://github.com/tmenant/7D2D-Procedural-Caves/compare/2.1.1...2.2.0
